@@ -4,8 +4,6 @@ A drum looper plugin (VST3) with its own tempo and about 10 channels, each with 
 
 This is a VST3 plugin that was generated entirely by AI. Any resemblance to other existing plugins or pedals is purely coincidental.
 
-View a demo here: https://youtu.be/FZvhZNlLkHA
-
 ## Features
 
 - Own tempo, set inside the plugin.
